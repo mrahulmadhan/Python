@@ -1,0 +1,17 @@
+def are_arrays_equal(arr1, arr2):
+    if len(arr1) != len(arr2):
+        return False
+
+    for i in range(len(arr1)):
+        if arr1[i] != arr2[i]:
+            return False
+
+    return True
+
+
+if __name__ == "__main__":
+    a = [1, 2, 3, 4]
+    b = [1, 2, 3, 4]
+    print("Array 1:", a)
+    print("Array 2:", b)
+    print("Are Arrays Equal:", are_arrays_equal(a, b))
